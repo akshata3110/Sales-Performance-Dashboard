@@ -1,0 +1,1 @@
+Import CSV, create DAX measures, build KPI cards and charts for region/category/month/product.

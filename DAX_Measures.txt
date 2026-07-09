@@ -1,0 +1,4 @@
+Total Sales = SUM(Sales_Data[Sales])
+Total Profit = SUM(Sales_Data[Profit])
+Total Orders = COUNTROWS(Sales_Data)
+Average Order Value = DIVIDE([Total Sales],[Total Orders],0)
